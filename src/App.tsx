@@ -16,7 +16,7 @@ export function App() {
             <div className="text-center">
               <h2 className="text-2xl font-bold">Hamed Araab</h2>
               <span>
-                Systems Modeling & Data Analytics Student @ Amirkabir University
+                Systems Modeling & Data Analysis Student @ Amirkabir University
                 of Technology (Tehran Polytechnic)
               </span>
             </div>

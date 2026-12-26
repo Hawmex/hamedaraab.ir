@@ -35,7 +35,7 @@ export function App() {
               </a>
             </div>
             <div className="flex flex-col p-4 gap-4 max-w-7xl mx-auto">
-              <p className="mt-4">Updated on: 2026-05-19</p>
+              <p className="mt-4">Updated on: 2026-12-27</p>
               <h3 className="mt-4 text-xl font-semibold">Short Bio</h3>
               <p>
                 I am a researcher at the intersection of optimization, machine
@@ -52,30 +52,31 @@ export function App() {
                 systems in practical settings.
               </p>
               <p>
-                I am currently an MSc candidate in Industrial Engineering
-                (Systems Modeling and Data Analysis) at Amirkabir University of
-                Technology, where my research centers on the dynamic control of
-                road networks and autonomous vehicle systems. My work sits at
-                the crossroads of sequential decision-making, stochastic
-                optimization, and transportation, where systems must act
-                intelligently under uncertainty and without knowledge of future
-                states. Beyond my thesis, my coursework in Stochastic Processes
-                and Game Theory has broadened my research perspective to
-                encompass both single-agent and multi-agent optimization
-                problems, with applications in congestion management, traffic
-                flow, and large-scale network design.
+                I hold an MSc in Industrial Engineering (Systems Modeling and
+                Data Analysis) from Amirkabir University of Technology, where my
+                thesis addressed the real-time optimization of road network
+                configuration using reinforcement learning. This work led to a
+                preprint on joint dynamic lane reversal and variable speed limit
+                control using a Graphormer-based approach. Beyond my thesis, my
+                coursework in Stochastic Processes and Game Theory has broadened
+                my perspective to both single-agent and multi-agent optimization
+                problems.
               </p>
               <h3 className="mt-4 text-xl font-semibold">Research Interests</h3>
               <ul className="list-disc list-inside">
                 <li>
-                  Data-driven optimization for transportation and logistics
+                  Reinforcement learning and sequential decision-making under
+                  uncertainty
                 </li>
                 <li>
-                  Sequential and adaptive decision-making under uncertainty
+                  Deep learning for graph-structured, spatio-temporal, and
+                  visual data
                 </li>
-                <li>Robust and stochastic optimization</li>
                 <li>
-                  Operations research applied to urban and network systems
+                  Intelligent transportation systems and network optimization
+                </li>
+                <li>
+                  Data-driven and physics-enhanced modeling of dynamical systems
                 </li>
               </ul>
               <h3 className="mt-4 text-xl font-semibold">Honors and Awards</h3>

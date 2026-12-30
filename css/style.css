@@ -78,7 +78,6 @@ body {
 }
 
 h1,
-h2,
 h3,
 p,
 ul {
@@ -86,8 +85,8 @@ ul {
   padding: 0;
 }
 
+.site-title,
 h1,
-h2,
 h3 {
   line-height: 1.2;
   text-wrap: balance;
@@ -117,7 +116,7 @@ header {
   padding: var(--s4) 0;
 }
 
-h1 {
+.site-title {
   font-size: var(--text-m);
 }
 
@@ -221,7 +220,7 @@ button {
   border-radius: 50%;
 }
 
-h2 {
+h1 {
   margin: var(--s4) 0 var(--s2);
   font-size: var(--text-xl);
 }
@@ -333,14 +332,14 @@ footer {
 }
 
 /* Interface text (not prose) is set in the mono cut */
-h1,
+.site-title,
 nav a,
 #theme-menu button,
 footer {
   font-family: NewCMMono, ui-monospace, monospace;
 }
 
-h1 {
+.site-title {
   font-weight: 400;
 }
 
